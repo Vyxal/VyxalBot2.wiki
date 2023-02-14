@@ -1,0 +1,1 @@
+Welcome to the VyxalBot2 wiki! Here you can learn about all the features this bot has to offer.
